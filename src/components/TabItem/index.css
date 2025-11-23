@@ -1,0 +1,24 @@
+.tab-Item{
+  color: #7b8794;
+  border-bottom:  #dfe2e5 3px solid;
+  border-top:none;
+  border-left: none;
+  border-right: none;
+  padding: 10px;
+  font-size: 26px;
+  background-color: #00000000;
+  cursor: pointer;
+  outline:none;
+}
+.active-tab {
+  color: #2563eb;
+  border-bottom: 3px solid #2563eb;
+    border-top:none;
+    border-left: none;
+    border-right: none;
+    padding: 10px;
+    font-size: 26px;
+    background-color: #00000000;
+    cursor: pointer;
+    outline:none;
+}
